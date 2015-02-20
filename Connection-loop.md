@@ -1,4 +1,5 @@
 This flowchart shows the basics of what happens when the user presses the connect button.
 
 ***
-![Connection Loop](https://github.com/stenmark/GSCSportIdentEnduro/blob/master/doc/connectionloop.JPG)
+[Image in full resolution](https://raw.githubusercontent.com/stenmark/GSCSportIdentEnduro/master/doc/connectionloop.JPG)
+![Connection Loop](https://raw.githubusercontent.com/stenmark/GSCSportIdentEnduro/master/doc/connectionloop.JPG)
