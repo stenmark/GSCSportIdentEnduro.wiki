@@ -40,3 +40,8 @@ This approach is very difficult to overview. I have found it problematic to make
 Here is an attempt to explain "3" from above, the GUI comes into view.
 [Full res image](https://raw.githubusercontent.com/stenmark/GSCSportIdentEnduro/master/doc/update_fragment_when_it_comes_inView.JPG)
 ![](https://github.com/stenmark/GSCSportIdentEnduro/blob/master/doc/update_fragment_when_it_comes_inView.JPG)
+
+### The GUI is updated by an external object
+Here is an attempt to explain "2" from above, an external object calls listCompetitors() to order an update of the GUI.
+[Full res image](https://raw.githubusercontent.com/stenmark/GSCSportIdentEnduro/master/doc/update_fragment_from_external.JPG)
+![](https://github.com/stenmark/GSCSportIdentEnduro/blob/master/doc/update_fragment_from_external.JPG)
